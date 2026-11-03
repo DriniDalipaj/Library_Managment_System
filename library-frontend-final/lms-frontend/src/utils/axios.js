@@ -2,7 +2,7 @@ import axios from 'axios';
 
 //Te gjitha thirjt e axios behen me kete baseURL
 const axiosInstance = axios.create({
-  baseURL: '/api',
+  baseURL: import.meta.env.VITE_API_URL || '/api',
   headers: {
     'Content-Type': 'application/json',
   },

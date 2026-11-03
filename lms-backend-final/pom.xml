@@ -8,7 +8,7 @@
 		<version>3.5.8</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.ritech</groupId>
+	<groupId>com.libtech</groupId>
 	<artifactId>lms-backend-final</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>lms-backend-final</name>

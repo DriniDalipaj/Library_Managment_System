@@ -90,7 +90,7 @@ const Login = () => {
         <div className="demo-credentials">
           <p><strong>Demo Credentials:</strong></p>
           <p>User: drini@library.com / drini123</p>
-          <p>Admin: ritech@library.com / ritech123</p>
+          <p>Admin: admin@library.com / admin123</p>
         </div>
       </div>
     </div>
