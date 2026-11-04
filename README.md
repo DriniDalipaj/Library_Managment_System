@@ -138,3 +138,8 @@ No trailing slash on the Vercel URL. Save. Render restarts the API.
 Open the Vercel URL. Log in with a demo account. Add a book. If that works, put the Vercel link on your CV.
 
 If the AI buttons fail, the rest of the app can still work. That usually means `OPENAI_API_KEY` is missing or the key has no credit.
+
+## Live Demo
+https://library-managment-system-fawn.vercel.app
+
+Demo login: drini@library.com / drini123
